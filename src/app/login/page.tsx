@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 
 export default function LoginPage() {
@@ -53,7 +54,7 @@ export default function LoginPage() {
             href="/"
             className="inline-flex items-center gap-2 font-bold text-base tracking-tight"
           >
-            <span className="inline-block w-2.5 h-2.5 rounded-full bg-accent" />
+            <Image src="/logo.svg" alt="ShortlistCV logo" width={32} height={32} className="rounded-lg" />
             <span>shortlistcv</span>
           </Link>
           <h1 className="text-2xl font-bold tracking-tight">
