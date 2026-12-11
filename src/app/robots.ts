@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/dashboard", "/api/", "/auth/"],
       },
     ],
-    sitemap: "https://shortlst.cv/sitemap.xml",
-    host: "https://shortlst.cv",
+    sitemap: "https://www.shortlst.cv/sitemap.xml",
+    host: "https://www.shortlst.cv",
   };
 }
