@@ -17,7 +17,7 @@
     "openai": "^4.77.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "unpdf": "^0.12.3"
+    "unpdf": "^0.12.2"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
