@@ -7,7 +7,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://shortlst.cv"),
+  metadataBase: new URL("https://www.shortlst.cv"),
   title: {
     default: "ShortlistCV (shortlst.cv) — AI Resume Screening & Candidate Ranking",
     template: "%s | ShortlistCV",
@@ -23,25 +23,43 @@ export const metadata: Metadata = {
     "AI hiring tool India",
     "global resume screening SaaS",
     "candidate shortlisting software",
+    "screen resumes with AI",
+    "rank candidates 0-100",
+    "hire faster AI tool",
   ],
   alternates: {
-    canonical: "/",
+    canonical: "https://www.shortlst.cv/",
+  },
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: "/logo.svg",
+    apple: "/logo.svg",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
     alternateLocale: ["en_IN"],
-    url: "https://shortlst.cv",
+    url: "https://www.shortlst.cv/",
     siteName: "ShortlistCV",
     title: "ShortlistCV — AI Resume Screening & Candidate Ranking",
     description:
       "Batch-screen PDF resumes against job descriptions, rank candidates 0–100, add recruiter notes, and export shortlist PDFs or CSVs.",
+    images: [
+      {
+        url: "/logo.svg",
+        width: 512,
+        height: 512,
+        alt: "ShortlistCV logo",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "ShortlistCV — AI Resume Screening & Candidate Ranking",
     description:
       "Rank candidate resumes fast with structured AI scoring, disposition filters, and instant PDF/CSV exports.",
+    creator: "@noxvaita",
+    images: ["/logo.svg"],
   },
   robots: {
     index: true,
@@ -61,26 +79,52 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://shortlst.cv/#organization",
+      "@id": "https://www.shortlst.cv/#organization",
       name: "ShortlistCV",
-      url: "https://shortlst.cv",
+      url: "https://www.shortlst.cv/",
+      logo: "https://www.shortlst.cv/logo.svg",
       foundingDate: "2021",
       description:
         "Global AI resume screening and candidate ranking platform serving hiring teams worldwide and in India.",
+      sameAs: [
+        "https://x.com/noxvaita",
+        "https://t.me/noxvaita",
+        "https://www.facebook.com/share/1AEHrX8Urh/",
+      ],
+      contactPoint: {
+        "@type": "ContactPoint",
+        email: "support@shortlst.cv",
+        contactType: "customer support",
+        availableLanguage: ["en"],
+      },
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://shortlst.cv/#software",
+      "@id": "https://www.shortlst.cv/#software",
       name: "ShortlistCV",
-      url: "https://shortlst.cv",
+      url: "https://www.shortlst.cv/",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Web",
-      offers: {
-        "@type": "Offer",
-        price: "9",
-        priceCurrency: "USD",
-        description: "25 CV Screening Credits pack (plus starter free credits)",
-      },
+      offers: [
+        {
+          "@type": "Offer",
+          price: "4",
+          priceCurrency: "USD",
+          description: "10 CV Screening Credits pack",
+        },
+        {
+          "@type": "Offer",
+          price: "9",
+          priceCurrency: "USD",
+          description: "25 CV Screening Credits pack (plus 3 starter free credits)",
+        },
+        {
+          "@type": "Offer",
+          price: "29",
+          priceCurrency: "USD",
+          description: "100 CV Screening Credits pack",
+        },
+      ],
       provider: {
         "@id": "https://shortlst.cv/#organization",
       },
