@@ -43,8 +43,7 @@ export function buildCandidatesCsv(records: ScreeningRecord[]): string {
     ].join(",");
   });
 
-  return "﻿" + [headers.map(sanitizeCell).join(","), ...rows].join("
-");
+  return "﻿" + [headers.map(sanitizeCell).join(","), ...rows].join("\n");
 }
 
 export function downloadCsvFile(csvContent: string, fileName: string): void {
