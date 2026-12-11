@@ -1,1 +1,301 @@
-InVzZSBjbGllbnQiOwoKaW1wb3J0IFJlYWN0LCB7IHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgewogIENSRURJVF9QTEFOUywKICBDUkVESVRfUEFDS19ERUZBVUxULAogIFBBWU1FTlRfREVTVElOQVRJT05TLAogIGdldFBsYW5QcmljZUlkLAp9IGZyb20gIkAvbGliL3BheW1lbnRDb25maWciOwoKaW50ZXJmYWNlIEJ1eUNyZWRpdHNNb2RhbFByb3BzIHsKICBpc09wZW46IGJvb2xlYW47CiAgb25DbG9zZTogKCkgPT4gdm9pZDsKICBvblN0YXJ0UGFkZGxlQ2hlY2tvdXQ6IChwcmljZUlkOiBzdHJpbmcpID0+IFByb21pc2U8dm9pZD47CiAgaXNQYWRkbGVMb2FkaW5nOiBib29sZWFuOwp9Cgp0eXBlIFRhYk1ldGhvZCA9ICJwYWRkbGUiIHwgInVzZHRfdHJjMjAiIHwgInVzZHRfYmVwMjAiIHwgInVwaV9tZXJjaGFudCI7CgpleHBvcnQgZnVuY3Rpb24gQnV5Q3JlZGl0c01vZGFsKHsKICBpc09wZW4sCiAgb25DbG9zZSwKICBvblN0YXJ0UGFkZGxlQ2hlY2tvdXQsCiAgaXNQYWRkbGVMb2FkaW5nLAp9OiBCdXlDcmVkaXRzTW9kYWxQcm9wcykgewogIGNvbnN0IFt0YWIsIHNldFRhYl0gPSB1c2VTdGF0ZTxUYWJNZXRob2Q+KCJwYWRkbGUiKTsKICBjb25zdCBbc2VsZWN0ZWRQbGFuLCBzZXRTZWxlY3RlZFBsYW5dID0gdXNlU3RhdGUoQ1JFRElUX1BBQ0tfREVGQVVMVCk7CiAgY29uc3QgW3R4UmVmLCBzZXRUeFJlZl0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2NvcGllZCwgc2V0Q29waWVkXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbc3VibWl0dGluZywgc2V0U3VibWl0dGluZ10gPSB1c2VTdGF0ZShmYWxzZSk7CiAgY29uc3QgW3N0YXR1c01zZywgc2V0U3RhdHVzTXNnXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpOwogIGNvbnN0IFtlcnJvck1zZywgc2V0RXJyb3JNc2ddID0gdXNlU3RhdGU8c3RyaW5nIHwgbnVsbD4obnVsbCk7CgogIGlmICghaXNPcGVuKSByZXR1cm4gbnVsbDsKCiAgY29uc3QgY29weVRleHQgPSBhc3luYyAodmFsdWU6IHN0cmluZykgPT4gewogICAgaWYgKCF2YWx1ZSkgcmV0dXJuOwogICAgYXdhaXQgbmF2aWdhdG9yLmNsaXBib2FyZC53cml0ZVRleHQodmFsdWUpOwogICAgc2V0Q29waWVkKHRydWUpOwogICAgc2V0VGltZW91dCgoKSA9PiBzZXRDb3BpZWQoZmFsc2UpLCAyMDAwKTsKICB9OwoKICBjb25zdCBoYW5kbGVTdWJtaXRSZWZlcmVuY2UgPSBhc3luYyAoZTogUmVhY3QuRm9ybUV2ZW50KSA9PiB7CiAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICBzZXRFcnJvck1zZyhudWxsKTsKICAgIHNldFN0YXR1c01zZyhudWxsKTsKCiAgICBpZiAodGFiID09PSAicGFkZGxlIikgcmV0dXJuOwoKICAgIHNldFN1Ym1pdHRpbmcodHJ1ZSk7CiAgICB0cnkgewogICAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaCgiL2FwaS9wYXltZW50cy9tYW51YWwiLCB7CiAgICAgICAgbWV0aG9kOiAiUE9TVCIsCiAgICAgICAgaGVhZGVyczogeyAiQ29udGVudC1UeXBlIjogImFwcGxpY2F0aW9uL2pzb24iIH0sCiAgICAgICAgYm9keTogSlNPTi5zdHJpbmdpZnkoewogICAgICAgICAgbWV0aG9kOiB0YWIsCiAgICAgICAgICB0eFJlZmVyZW5jZTogdHhSZWYudHJpbSgpLAogICAgICAgICAgcGxhbklkOiBzZWxlY3RlZFBsYW4uaWQsCiAgICAgICAgfSksCiAgICAgIH0pOwogICAgICBjb25zdCBkYXRhID0gYXdhaXQgcmVzLmpzb24oKTsKICAgICAgaWYgKCFyZXMub2spIHsKICAgICAgICBzZXRFcnJvck1zZyhkYXRhPy5lcnJvciB8fCAiQ291bGQgbm90IHN1Ym1pdCBwYXltZW50IHJlZmVyZW5jZS4iKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgc2V0VHhSZWYoIiIpOwogICAgICBzZXRTdGF0dXNNc2coCiAgICAgICAgIlN1Ym1pdHRlZCEgQ3JlZGl0cyB3aWxsIGJlIGFkZGVkIG9uY2UgeW91ciBUWElEIC8gVVRSIGlzIHZlcmlmaWVkLiIKICAgICAgKTsKICAgIH0gY2F0Y2ggewogICAgICBzZXRFcnJvck1zZygiTmV0d29yayBlcnJvciB3aGlsZSBzdWJtaXR0aW5nIHBheW1lbnQgcHJvb2YuIik7CiAgICB9IGZpbmFsbHkgewogICAgICBzZXRTdWJtaXR0aW5nKGZhbHNlKTsKICAgIH0KICB9OwoKICBjb25zdCB1cGlEZWVwTGluayA9IGB1cGk6Ly9wYXk/cGE9JHtlbmNvZGVVUklDb21wb25lbnQoCiAgICBQQVlNRU5UX0RFU1RJTkFUSU9OUy51cGlfbWVyY2hhbnQudXBpSWQKICApfSZwbj0ke2VuY29kZVVSSUNvbXBvbmVudCgKICAgIFBBWU1FTlRfREVTVElOQVRJT05TLnVwaV9tZXJjaGFudC5wYXllZU5hbWUKICApfSZhbT0ke3NlbGVjdGVkUGxhbi5pbnJQcmljZX0mY3U9SU5SYDsKCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJmaXhlZCBpbnNldC0wIHotNTAgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgYmctc2xhdGUtOTAwLzQwIHAtNCI+CiAgICAgIDxkaXYKICAgICAgICByb2xlPSJkaWFsb2ciCiAgICAgICAgYXJpYS1tb2RhbD0idHJ1ZSIKICAgICAgICBhcmlhLWxhYmVsPSJCdXkgU2NyZWVuaW5nIENyZWRpdHMiCiAgICAgICAgY2xhc3NOYW1lPSJ3LWZ1bGwgbWF4LXctbGcgYmctd2hpdGUgYm9yZGVyIGJvcmRlci1zbGF0ZS0yMDAgcm91bmRlZC14bCBwLTUgc206cC02IHNwYWNlLXktNSIKICAgICAgPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLXN0YXJ0IGp1c3RpZnktYmV0d2VlbiBnYXAtMyBwYi0zIGJvcmRlci1iIGJvcmRlci1zbGF0ZS0yMDAiPgogICAgICAgICAgPGRpdj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJpbmxpbmUtYmxvY2sgdGV4dC14cyBmb250LXNlbWlib2xkIHVwcGVyY2FzZSB0cmFja2luZy13aWRlciBweC0yIHB5LTAuNSByb3VuZGVkIGJnLWJsdWUtNTAgdGV4dC1hY2NlbnQiPgogICAgICAgICAgICAgICt7c2VsZWN0ZWRQbGFuLmNyZWRpdHN9IFNjcmVlbmluZyBDcmVkaXRzCiAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgPGgyIGNsYXNzTmFtZT0idGV4dC1sZyBmb250LWJvbGQgdGV4dC1zbGF0ZS05MDAgbXQtMSI+CiAgICAgICAgICAgICAgQ2hvb3NlIGEgUGxhbgogICAgICAgICAgICA8L2gyPgogICAgICAgICAgPC9kaXY+CgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgIG9uQ2xpY2s9e29uQ2xvc2V9CiAgICAgICAgICAgIGNsYXNzTmFtZT0icm91bmRlZC1sZyBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCBweC0yLjUgcHktMSB0ZXh0LXhzIGZvbnQtc2VtaWJvbGQgdGV4dC1zbGF0ZS02MDAgaG92ZXI6Ym9yZGVyLWFjY2VudCBob3Zlcjp0ZXh0LWFjY2VudCIKICAgICAgICAgID4KICAgICAgICAgICAgQ2xvc2UKICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgIDwvZGl2PgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBncmlkLWNvbHMtMyBnYXAtMiI+CiAgICAgICAgICB7Q1JFRElUX1BMQU5TLm1hcCgocGxhbikgPT4gKAogICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAga2V5PXtwbGFuLmlkfQogICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7CiAgICAgICAgICAgICAgICBzZXRTZWxlY3RlZFBsYW4ocGxhbik7CiAgICAgICAgICAgICAgICBzZXRFcnJvck1zZyhudWxsKTsKICAgICAgICAgICAgICAgIHNldFN0YXR1c01zZyhudWxsKTsKICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgIGNsYXNzTmFtZT17YHB5LTIuNSBweC0yIHJvdW5kZWQtbGcgYm9yZGVyIHRleHQtY2VudGVyIHRyYW5zaXRpb24tY29sb3JzICR7CiAgICAgICAgICAgICAgICBzZWxlY3RlZFBsYW4uaWQgPT09IHBsYW4uaWQKICAgICAgICAgICAgICAgICAgPyAiYmctYWNjZW50IHRleHQtd2hpdGUgYm9yZGVyLWFjY2VudCIKICAgICAgICAgICAgICAgICAgOiAiYmctd2hpdGUgdGV4dC1zbGF0ZS03MDAgYm9yZGVyLXNsYXRlLTIwMCBob3Zlcjpib3JkZXItYWNjZW50IgogICAgICAgICAgICAgIH1gfQogICAgICAgICAgICA+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJibG9jayB0ZXh0LXNtIGZvbnQtYm9sZCI+CiAgICAgICAgICAgICAgICB7cGxhbi5jcmVkaXRzfSBjcmVkaXRzCiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iYmxvY2sgdGV4dC14cyBmb250LXNlbWlib2xkIG9wYWNpdHktOTAiPgogICAgICAgICAgICAgICAgJHtwbGFuLnVzZFByaWNlfSDCtyDigrl7cGxhbi5pbnJQcmljZX0KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAge3BsYW4uaWQgPT09ICJwYWNrXzEwMCIgJiYgKAogICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJibG9jayB0ZXh0LVsxMHB4XSBmb250LXNlbWlib2xkIG9wYWNpdHktOTAiPgogICAgICAgICAgICAgICAgICBCZXN0IHZhbHVlCiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICB7cGxhbi5pZCA9PT0gInBhY2tfMjUiICYmICgKICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iYmxvY2sgdGV4dC1bMTBweF0gZm9udC1zZW1pYm9sZCBvcGFjaXR5LTkwIj4KICAgICAgICAgICAgICAgICAgTW9zdCBwb3B1bGFyCiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICApKX0KICAgICAgICA8L2Rpdj4KCiAgICAgICAgPGgzIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LWJvbGQgdGV4dC1zbGF0ZS05MDAiPgogICAgICAgICAgQ2hvb3NlIFBheW1lbnQgTWV0aG9kCiAgICAgICAgPC9oMz4KCiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImdyaWQgZ3JpZC1jb2xzLTIgc206Z3JpZC1jb2xzLTQgZ2FwLTIiPgogICAgICAgICAge1sKICAgICAgICAgICAgeyBpZDogInBhZGRsZSIsIGxhYmVsOiBgQ2FyZCAoJCR7c2VsZWN0ZWRQbGFuLnVzZFByaWNlfSlgIH0sCiAgICAgICAgICAgIHsgaWQ6ICJ1c2R0X3RyYzIwIiwgbGFiZWw6ICJVU0RUIFRSQzIwIiB9LAogICAgICAgICAgICB7IGlkOiAidXNkdF9iZXAyMCIsIGxhYmVsOiAiVVNEVCBCRVAyMCIgfSwKICAgICAgICAgICAgeyBpZDogInVwaV9tZXJjaGFudCIsIGxhYmVsOiBgVVBJICjigrkke3NlbGVjdGVkUGxhbi5pbnJQcmljZX0pYCB9LAogICAgICAgICAgXS5tYXAoKGl0ZW0pID0+ICgKICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgIGtleT17aXRlbS5pZH0KICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gewogICAgICAgICAgICAgICAgc2V0VGFiKGl0ZW0uaWQgYXMgVGFiTWV0aG9kKTsKICAgICAgICAgICAgICAgIHNldEVycm9yTXNnKG51bGwpOwogICAgICAgICAgICAgICAgc2V0U3RhdHVzTXNnKG51bGwpOwogICAgICAgICAgICAgIH19CiAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgcHktMiBweC0yLjUgcm91bmRlZC1sZyBib3JkZXIgdGV4dC14cyBmb250LXNlbWlib2xkIHRyYW5zaXRpb24tY29sb3JzICR7CiAgICAgICAgICAgICAgICB0YWIgPT09IGl0ZW0uaWQKICAgICAgICAgICAgICAgICAgPyAiYmctYWNjZW50IHRleHQtd2hpdGUgYm9yZGVyLWFjY2VudCIKICAgICAgICAgICAgICAgICAgOiAiYmctd2hpdGUgdGV4dC1zbGF0ZS03MDAgYm9yZGVyLXNsYXRlLTIwMCBob3Zlcjpib3JkZXItYWNjZW50IgogICAgICAgICAgICAgIH1gfQogICAgICAgICAgICA+CiAgICAgICAgICAgICAge2l0ZW0ubGFiZWx9CiAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgKSl9CiAgICAgICAgPC9kaXY+CgogICAgICAgIHt0YWIgPT09ICJwYWRkbGUiID8gKAogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktNCBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCByb3VuZGVkLWxnIHAtNCBiZy1zbGF0ZS01MC82MCI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWJhc2VsaW5lIGp1c3RpZnktYmV0d2VlbiI+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1zbGF0ZS05MDAiPgogICAgICAgICAgICAgICAgR2xvYmFsIENhcmQgLyBBcHBsZSBQYXkgLyBHb29nbGUgUGF5CiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1sZyBmb250LWV4dHJhYm9sZCB0ZXh0LWFjY2VudCI+CiAgICAgICAgICAgICAgICAke3NlbGVjdGVkUGxhbi51c2RQcmljZX0KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgdGV4dC1zbGF0ZS02MDAiPgogICAgICAgICAgICAgIEluc3RhbnQgYXV0b21hdGljIGNyZWRpdCB0b3AtdXAgdmlhIFBhZGRsZSBnbG9iYWwgY2hlY2tvdXQuCiAgICAgICAgICAgICAge3NlbGVjdGVkUGxhbi5pZCA9PT0gInBhY2tfMTAwIgogICAgICAgICAgICAgICAgPyAiIEJlc3QgdmFsdWUg4oCUICQwLjI5IHBlciByZXN1bWUuIgogICAgICAgICAgICAgICAgOiBzZWxlY3RlZFBsYW4uaWQgPT09ICJwYWNrXzEwIgogICAgICAgICAgICAgICAgICA/ICIgJDAuNDAgcGVyIHJlc3VtZS4iCiAgICAgICAgICAgICAgICAgIDogIiAkMC4zNiBwZXIgcmVzdW1lLiJ9CiAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBvblN0YXJ0UGFkZGxlQ2hlY2tvdXQoZ2V0UGxhblByaWNlSWQoc2VsZWN0ZWRQbGFuKSl9CiAgICAgICAgICAgICAgZGlzYWJsZWQ9e2lzUGFkZGxlTG9hZGluZ30KICAgICAgICAgICAgICBjbGFzc05hbWU9InctZnVsbCBiZy1hY2NlbnQgdGV4dC13aGl0ZSB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgcHktMi41IHB4LTQgcm91bmRlZC1sZyBob3ZlcjpiZy1ibHVlLTYwMCBkaXNhYmxlZDpvcGFjaXR5LTYwIgogICAgICAgICAgICA+CiAgICAgICAgICAgICAge2lzUGFkZGxlTG9hZGluZwogICAgICAgICAgICAgICAgPyAiT3BlbmluZyBDaGVja291dC4uLiIKICAgICAgICAgICAgICAgIDogYFBheSAkJHtzZWxlY3RlZFBsYW4udXNkUHJpY2V9ICYgR2V0ICR7c2VsZWN0ZWRQbGFuLmNyZWRpdHN9IENyZWRpdHNgfQogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiAoCiAgICAgICAgICA8Zm9ybSBvblN1Ym1pdD17aGFuZGxlU3VibWl0UmVmZXJlbmNlfSBjbGFzc05hbWU9InNwYWNlLXktNCI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCByb3VuZGVkLWxnIHAtNCBiZy1zbGF0ZS01MC82MCBzcGFjZS15LTIuNSI+CiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIGZvbnQtc2VtaWJvbGQgdGV4dC1zbGF0ZS04MDAiPgogICAgICAgICAgICAgICAge1BBWU1FTlRfREVTVElOQVRJT05TW3RhYl0ubGFiZWx9CiAgICAgICAgICAgICAgPC9wPgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LXNsYXRlLTUwMCI+CiAgICAgICAgICAgICAgICB7dGFiID09PSAidXBpX21lcmNoYW50IgogICAgICAgICAgICAgICAgICA/IGBQYXkg4oK5JHtzZWxlY3RlZFBsYW4uaW5yUHJpY2V9IHZpYSBhbnkgVVBJIGFwcCAoR1BheSwgUGhvbmVQZSwgUGF5dG0sIEFpcnRlbClgCiAgICAgICAgICAgICAgICAgIDogYFNlbmQgZXhhY3QgJHtzZWxlY3RlZFBsYW4udXNkUHJpY2V9IFVTRFQgb24gJHsKICAgICAgICAgICAgICAgICAgICAgIHRhYiA9PT0gInVzZHRfdHJjMjAiID8gIlRSQzIwIiA6ICJCRVAyMCIKICAgICAgICAgICAgICAgICAgICB9IG5ldHdvcmsgb25seWB9CiAgICAgICAgICAgICAgPC9wPgoKICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0yIHJvdW5kZWQtbGcgYm9yZGVyIGJvcmRlci1zbGF0ZS0zMDAgYmctd2hpdGUgcHgtMyBweS0yIj4KICAgICAgICAgICAgICAgIDxjb2RlIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LXNsYXRlLTkwMCBicmVhay1hbGwiPgogICAgICAgICAgICAgICAgICB7dGFiID09PSAidXBpX21lcmNoYW50IgogICAgICAgICAgICAgICAgICAgID8gUEFZTUVOVF9ERVNUSU5BVElPTlMudXBpX21lcmNoYW50LnVwaUlkIHx8CiAgICAgICAgICAgICAgICAgICAgICAiU2V0IE5FWFRfUFVCTElDX01FUkNIQU5UX1VQSV9JRCIKICAgICAgICAgICAgICAgICAgICA6IFBBWU1FTlRfREVTVElOQVRJT05TW3RhYl0uYWRkcmVzcyB8fAogICAgICAgICAgICAgICAgICAgICAgIlNldCBVU0RUIHdhbGxldCBhZGRyZXNzIGluIC5lbnYifQogICAgICAgICAgICAgICAgPC9jb2RlPgogICAgICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+CiAgICAgICAgICAgICAgICAgICAgY29weVRleHQoCiAgICAgICAgICAgICAgICAgICAgICB0YWIgPT09ICJ1cGlfbWVyY2hhbnQiCiAgICAgICAgICAgICAgICAgICAgICAgID8gUEFZTUVOVF9ERVNUSU5BVElPTlMudXBpX21lcmNoYW50LnVwaUlkCiAgICAgICAgICAgICAgICAgICAgICAgIDogUEFZTUVOVF9ERVNUSU5BVElPTlNbdGFiXS5hZGRyZXNzCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0ic2hyaW5rLTAgcm91bmRlZCBiZy1ibHVlLTUwIHB4LTIuNSBweS0xIHRleHQteHMgZm9udC1zZW1pYm9sZCB0ZXh0LWFjY2VudCBob3ZlcjpiZy1ibHVlLTEwMCIKICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAge2NvcGllZCA/ICJDb3BpZWQiIDogIkNvcHkifQogICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICAgIHt0YWIgPT09ICJ1cGlfbWVyY2hhbnQiICYmCiAgICAgICAgICAgICAgICBQQVlNRU5UX0RFU1RJTkFUSU9OUy51cGlfbWVyY2hhbnQudXBpSWQgJiYgKAogICAgICAgICAgICAgICAgICA8YQogICAgICAgICAgICAgICAgICAgIGhyZWY9e3VwaURlZXBMaW5rfQogICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0iaW5saW5lLWJsb2NrIHRleHQteHMgZm9udC1zZW1pYm9sZCB0ZXh0LWFjY2VudCBob3Zlcjp1bmRlcmxpbmUiCiAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICBPcGVuIFVQSSBBcHAgZGlyZWN0bHkgKOKCuXtzZWxlY3RlZFBsYW4uaW5yUHJpY2V9KSDihpcKICAgICAgICAgICAgICAgICAgPC9hPgogICAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0xLjUiPgogICAgICAgICAgICAgIDxsYWJlbAogICAgICAgICAgICAgICAgaHRtbEZvcj0idHhSZWYiCiAgICAgICAgICAgICAgICBjbGFzc05hbWU9ImJsb2NrIHRleHQteHMgZm9udC1zZW1pYm9sZCB0ZXh0LXNsYXRlLTgwMCIKICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICB7dGFiID09PSAidXBpX21lcmNoYW50IgogICAgICAgICAgICAgICAgICA/ICJFbnRlciAxMi1EaWdpdCBVUEkgVVRSIC8gUmVmZXJlbmNlIE51bWJlciIKICAgICAgICAgICAgICAgICAgOiAiRW50ZXIgQmxvY2tjaGFpbiBUcmFuc2FjdGlvbiBIYXNoIChUWElEKSJ9CiAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgIGlkPSJ0eFJlZiIKICAgICAgICAgICAgICAgIHR5cGU9InRleHQiCiAgICAgICAgICAgICAgICByZXF1aXJlZAogICAgICAgICAgICAgICAgdmFsdWU9e3R4UmVmfQogICAgICAgICAgICAgICAgb25DaGFuZ2U9eyhlKSA9PiBzZXRUeFJlZihlLnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj17CiAgICAgICAgICAgICAgICAgIHRhYiA9PT0gInVwaV9tZXJjaGFudCIKICAgICAgICAgICAgICAgICAgICA/ICJlLmcuLCA0MzQ1MTI5ODc2NTQiCiAgICAgICAgICAgICAgICAgICAgOiAiZS5nLiwgOWY4NGMyZTEuLi4gKEJpbmFuY2UgLyBXYWxsZXQgVFhJRCkiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9InctZnVsbCByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItc2xhdGUtMzAwIGJnLXdoaXRlIHB4LTMuNSBweS0yIHRleHQtc20gdGV4dC1zbGF0ZS05MDAgcGxhY2Vob2xkZXI6dGV4dC1zbGF0ZS00MDAgZm9jdXM6b3V0bGluZS1ub25lIGZvY3VzOmJvcmRlci1hY2NlbnQiCiAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICB7ZXJyb3JNc2cgJiYgKAogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyBmb250LW1lZGl1bSB0ZXh0LXNsYXRlLTkwMCBiZy1zbGF0ZS0xMDAgYm9yZGVyIGJvcmRlci1zbGF0ZS0zMDAgcm91bmRlZC1sZyBweC0zIHB5LTIiPgogICAgICAgICAgICAgICAge2Vycm9yTXNnfQogICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgKX0KCiAgICAgICAgICAgIHtzdGF0dXNNc2cgJiYgKAogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyBmb250LXNlbWlib2xkIHRleHQtYWNjZW50IGJnLWJsdWUtNTAgYm9yZGVyIGJvcmRlci1ibHVlLTIwMCByb3VuZGVkLWxnIHB4LTMgcHktMiI+CiAgICAgICAgICAgICAgICB7c3RhdHVzTXNnfQogICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgKX0KCiAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICB0eXBlPSJzdWJtaXQiCiAgICAgICAgICAgICAgZGlzYWJsZWQ9e3N1Ym1pdHRpbmd9CiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJ3LWZ1bGwgYmctYWNjZW50IHRleHQtd2hpdGUgdGV4dC1zbSBmb250LXNlbWlib2xkIHB5LTIuNSBweC00IHJvdW5kZWQtbGcgaG92ZXI6YmctYmx1ZS02MDAgZGlzYWJsZWQ6b3BhY2l0eS02MCIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIHtzdWJtaXR0aW5nID8gIlN1Ym1pdHRpbmcuLi4iIDogIlN1Ym1pdCBQYXltZW50IFJlZmVyZW5jZSJ9CiAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgPC9mb3JtPgogICAgICAgICl9CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgKTsKfQo=
+"use client";
+
+import React, { useState } from "react";
+import {
+  CREDIT_PLANS,
+  CREDIT_PACK_DEFAULT,
+  PAYMENT_DESTINATIONS,
+  getPlanPriceId,
+} from "@/lib/paymentConfig";
+
+interface BuyCreditsModalProps {
+  isOpen: boolean;
+  onClose: () => void;
+  onStartPaddleCheckout: (priceId: string) => Promise<void>;
+  isPaddleLoading: boolean;
+}
+
+type TabMethod = "paddle" | "usdt_trc20" | "usdt_bep20" | "upi_merchant";
+
+export function BuyCreditsModal({
+  isOpen,
+  onClose,
+  onStartPaddleCheckout,
+  isPaddleLoading,
+}: BuyCreditsModalProps) {
+  const [tab, setTab] = useState<TabMethod>("paddle");
+  const [selectedPlan, setSelectedPlan] = useState(CREDIT_PACK_DEFAULT);
+  const [txRef, setTxRef] = useState("");
+  const [copied, setCopied] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
+
+  if (!isOpen) return null;
+
+  const copyText = async (value: string) => {
+    if (!value) return;
+    await navigator.clipboard.writeText(value);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+
+  const handleSubmitReference = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setErrorMsg(null);
+    setStatusMsg(null);
+
+    if (tab === "paddle") return;
+
+    setSubmitting(true);
+    try {
+      const res = await fetch("/api/payments/manual", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          method: tab,
+          txReference: txRef.trim(),
+          planId: selectedPlan.id,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setErrorMsg(data?.error || "Could not submit payment reference.");
+        return;
+      }
+      setTxRef("");
+      setStatusMsg(
+        "Submitted! Credits will be added once your TXID / UTR is verified."
+      );
+    } catch {
+      setErrorMsg("Network error while submitting payment proof.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const upiDeepLink = `upi://pay?pa=${encodeURIComponent(
+    PAYMENT_DESTINATIONS.upi_merchant.upiId
+  )}&pn=${encodeURIComponent(
+    PAYMENT_DESTINATIONS.upi_merchant.payeeName
+  )}&am=${selectedPlan.inrPrice}&cu=INR`;
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4">
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Buy Screening Credits"
+        className="w-full max-w-lg bg-white border border-slate-200 rounded-xl p-5 sm:p-6 space-y-5"
+      >
+        <div className="flex items-start justify-between gap-3 pb-3 border-b border-slate-200">
+          <div>
+            <span className="inline-block text-xs font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-blue-50 text-accent">
+              +{selectedPlan.credits} Screening Credits
+            </span>
+            <h2 className="text-lg font-bold text-slate-900 mt-1">
+              Choose a Plan
+            </h2>
+          </div>
+
+          <button
+            type="button"
+            onClick={onClose}
+            className="rounded-lg border border-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-600 hover:border-accent hover:text-accent"
+          >
+            Close
+          </button>
+        </div>
+
+        <div className="grid grid-cols-3 gap-2">
+          {CREDIT_PLANS.map((plan) => (
+            <button
+              key={plan.id}
+              type="button"
+              onClick={() => {
+                setSelectedPlan(plan);
+                setErrorMsg(null);
+                setStatusMsg(null);
+              }}
+              className={`py-2.5 px-2 rounded-lg border text-center transition-colors ${
+                selectedPlan.id === plan.id
+                  ? "bg-accent text-white border-accent"
+                  : "bg-white text-slate-700 border-slate-200 hover:border-accent"
+              }`}
+            >
+              <span className="block text-sm font-bold">
+                {plan.credits} credits
+              </span>
+              <span className="block text-xs font-semibold opacity-90">
+                ${plan.usdPrice} · ₹{plan.inrPrice}
+              </span>
+              {plan.id === "pack_100" && (
+                <span className="block text-[10px] font-semibold opacity-90">
+                  Best value
+                </span>
+              )}
+              {plan.id === "pack_25" && (
+                <span className="block text-[10px] font-semibold opacity-90">
+                  Most popular
+                </span>
+              )}
+            </button>
+          ))}
+        </div>
+
+        <h3 className="text-sm font-bold text-slate-900">
+          Choose Payment Method
+        </h3>
+
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          {[
+            { id: "paddle", label: `Card ($${selectedPlan.usdPrice})` },
+            { id: "usdt_trc20", label: "USDT TRC20" },
+            { id: "usdt_bep20", label: "USDT BEP20" },
+            { id: "upi_merchant", label: `UPI (₹${selectedPlan.inrPrice})` },
+          ].map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => {
+                setTab(item.id as TabMethod);
+                setErrorMsg(null);
+                setStatusMsg(null);
+              }}
+              className={`py-2 px-2.5 rounded-lg border text-xs font-semibold transition-colors ${
+                tab === item.id
+                  ? "bg-accent text-white border-accent"
+                  : "bg-white text-slate-700 border-slate-200 hover:border-accent"
+              }`}
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
+
+        {tab === "paddle" ? (
+          <div className="space-y-4 border border-slate-200 rounded-lg p-4 bg-slate-50/60">
+            <div className="flex items-baseline justify-between">
+              <span className="text-sm font-semibold text-slate-900">
+                Global Card / Apple Pay / Google Pay
+              </span>
+              <span className="text-lg font-extrabold text-accent">
+                ${selectedPlan.usdPrice}
+              </span>
+            </div>
+            <p className="text-xs text-slate-600">
+              Instant automatic credit top-up via Paddle global checkout.
+              {selectedPlan.id === "pack_100"
+                ? " Best value — $0.29 per resume."
+                : selectedPlan.id === "pack_10"
+                  ? " $0.40 per resume."
+                  : " $0.36 per resume."}
+            </p>
+            <button
+              type="button"
+              onClick={() => onStartPaddleCheckout(getPlanPriceId(selectedPlan))}
+              disabled={isPaddleLoading}
+              className="w-full bg-accent text-white text-sm font-semibold py-2.5 px-4 rounded-lg hover:bg-blue-600 disabled:opacity-60"
+            >
+              {isPaddleLoading
+                ? "Opening Checkout..."
+                : `Pay $${selectedPlan.usdPrice} & Get ${selectedPlan.credits} Credits`}
+            </button>
+          </div>
+        ) : (
+          <form onSubmit={handleSubmitReference} className="space-y-4">
+            <div className="border border-slate-200 rounded-lg p-4 bg-slate-50/60 space-y-2.5">
+              <p className="text-xs font-semibold text-slate-800">
+                {PAYMENT_DESTINATIONS[tab].label}
+              </p>
+              <p className="text-xs text-slate-500">
+                {tab === "upi_merchant"
+                  ? `Pay ₹${selectedPlan.inrPrice} via any UPI app (GPay, PhonePe, Paytm, Airtel)`
+                  : `Send exact ${selectedPlan.usdPrice} USDT on ${
+                      tab === "usdt_trc20" ? "TRC20" : "BEP20"
+                    } network only`}
+              </p>
+
+              <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2">
+                <code className="text-xs text-slate-900 break-all">
+                  {tab === "upi_merchant"
+                    ? PAYMENT_DESTINATIONS.upi_merchant.upiId ||
+                      "Set NEXT_PUBLIC_MERCHANT_UPI_ID"
+                    : PAYMENT_DESTINATIONS[tab].address ||
+                      "Set USDT wallet address in .env"}
+                </code>
+                <button
+                  type="button"
+                  onClick={() =>
+                    copyText(
+                      tab === "upi_merchant"
+                        ? PAYMENT_DESTINATIONS.upi_merchant.upiId
+                        : PAYMENT_DESTINATIONS[tab].address
+                    )
+                  }
+                  className="shrink-0 rounded bg-blue-50 px-2.5 py-1 text-xs font-semibold text-accent hover:bg-blue-100"
+                >
+                  {copied ? "Copied" : "Copy"}
+                </button>
+              </div>
+
+              {tab === "upi_merchant" &&
+                PAYMENT_DESTINATIONS.upi_merchant.upiId && (
+                  <a
+                    href={upiDeepLink}
+                    className="inline-block text-xs font-semibold text-accent hover:underline"
+                  >
+                    Open UPI App directly (₹{selectedPlan.inrPrice}) ↗
+                  </a>
+                )}
+            </div>
+
+            <div className="space-y-1.5">
+              <label
+                htmlFor="txRef"
+                className="block text-xs font-semibold text-slate-800"
+              >
+                {tab === "upi_merchant"
+                  ? "Enter 12-Digit UPI UTR / Reference Number"
+                  : "Enter Blockchain Transaction Hash (TXID)"}
+              </label>
+              <input
+                id="txRef"
+                type="text"
+                required
+                value={txRef}
+                onChange={(e) => setTxRef(e.target.value)}
+                placeholder={
+                  tab === "upi_merchant"
+                    ? "e.g., 434512987654"
+                    : "e.g., 9f84c2e1... (Binance / Wallet TXID)"
+                }
+                className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-accent"
+              />
+            </div>
+
+            {errorMsg && (
+              <p className="text-xs font-medium text-slate-900 bg-slate-100 border border-slate-300 rounded-lg px-3 py-2">
+                {errorMsg}
+              </p>
+            )}
+
+            {statusMsg && (
+              <p className="text-xs font-semibold text-accent bg-blue-50 border border-blue-200 rounded-lg px-3 py-2">
+                {statusMsg}
+              </p>
+            )}
+
+            <button
+              type="submit"
+              disabled={submitting}
+              className="w-full bg-accent text-white text-sm font-semibold py-2.5 px-4 rounded-lg hover:bg-blue-600 disabled:opacity-60"
+            >
+              {submitting ? "Submitting..." : "Submit Payment Reference"}
+            </button>
+          </form>
+        )}
+      </div>
+    </div>
+  );
+}
