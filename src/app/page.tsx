@@ -1,6 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import { BRAND_EST_YEAR } from "@/lib/support";
+import { BrandLogo } from "@/components/BrandLogo";
+import { InstallAppButton } from "@/components/InstallAppButton";
 
 const FEATURES = [
   {
@@ -41,13 +43,7 @@ export default function HomePage() {
     <div className="bg-slate-50 text-slate-900">
       <header className="bg-white border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
-          <Link
-            href="/"
-            className="flex items-center gap-2 font-bold text-base tracking-tight"
-          >
-            <span className="inline-block w-2.5 h-2.5 rounded-full bg-accent" />
-            <span>shortlistcv</span>
-          </Link>
+          <BrandLogo />
 
           <div className="flex items-center gap-3">
             <a
@@ -68,6 +64,7 @@ export default function HomePage() {
             >
               Start Screening
             </Link>
+            <InstallAppButton />
           </div>
         </div>
       </header>
