@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { BRAND_EST_YEAR, SUPPORT_CHANNELS } from "@/lib/support";
 
 export function SupportFooter() {
@@ -43,7 +44,7 @@ export function SupportFooter() {
 
         <div className="pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-500">
           <div className="flex items-center gap-2">
-            <span className="inline-block w-2 h-2 rounded-full bg-accent" />
+            <Image src="/logo.svg" alt="ShortlistCV logo" width={20} height={20} className="rounded" />
             <Link href="/" className="font-bold text-slate-800">
               shortlistcv
             </Link>
