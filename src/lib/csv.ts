@@ -3,7 +3,6 @@ import type { ScreeningRecord } from "@/types";
 function sanitizeCell(value: string | number | null | undefined): string {
   const raw = value === null || value === undefined ? "" : String(value);
   const neutralized = /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
-]/.test(raw) ? `'${raw}` : raw;
   const escaped = neutralized.replace(/"/g, '""');
   return `"${escaped}"`;
 }
