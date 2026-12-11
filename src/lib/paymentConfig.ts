@@ -1,1 +1,63 @@
-ZXhwb3J0IGludGVyZmFjZSBDcmVkaXRQbGFuIHsKICBpZDogc3RyaW5nOwogIGNyZWRpdHM6IG51bWJlcjsKICB1c2RQcmljZTogbnVtYmVyOwogIGluclByaWNlOiBudW1iZXI7CiAgbGFiZWw6IHN0cmluZzsKICBwcmljZUlkRW52OiBzdHJpbmc7Cn0KCmV4cG9ydCBjb25zdCBDUkVESVRfUEFDS19ERUZBVUxUOiBDcmVkaXRQbGFuID0gewogIGlkOiAicGFja18yNSIsCiAgY3JlZGl0czogMjUsCiAgdXNkUHJpY2U6IDksCiAgaW5yUHJpY2U6IDc1MCwKICBsYWJlbDogIjI1IENWIFNjcmVlbmluZyBDcmVkaXRzIiwKICBwcmljZUlkRW52OiAiTkVYVF9QVUJMSUNfUEFERExFX1BSSUNFX0lEX0NSRURJVFMiLAp9OwoKLy8gRnJlZSBjcmVkaXRzIGZvciBldmVyeSBuZXcgdXNlciAoc2V0IGluIFN1cGFiYXNlIHNjaGVtYSBkZWZhdWx0KTogMy4KZXhwb3J0IGNvbnN0IEZSRUVfQ1JFRElUUyA9IDM7CgpleHBvcnQgY29uc3QgQ1JFRElUX1BMQU5TOiBDcmVkaXRQbGFuW10gPSBbCiAgewogICAgaWQ6ICJwYWNrXzEwIiwKICAgIGNyZWRpdHM6IDEwLAogICAgdXNkUHJpY2U6IDQsCiAgICBpbnJQcmljZTogMzUwLAogICAgbGFiZWw6ICIxMCBDViBTY3JlZW5pbmcgQ3JlZGl0cyIsCiAgICBwcmljZUlkRW52OiAiTkVYVF9QVUJMSUNfUEFERExFX1BSSUNFX0lEXzEwX0NSRURJVFMiLAogIH0sCiAgQ1JFRElUX1BBQ0tfREVGQVVMVCwKICB7CiAgICBpZDogInBhY2tfMTAwIiwKICAgIGNyZWRpdHM6IDEwMCwKICAgIHVzZFByaWNlOiAyOSwKICAgIGluclByaWNlOiAyNDAwLAogICAgbGFiZWw6ICIxMDAgQ1YgU2NyZWVuaW5nIENyZWRpdHMiLAogICAgcHJpY2VJZEVudjogIk5FWFRfUFVCTElDX1BBRERMRV9QUklDRV9JRF8xMDBfQ1JFRElUUyIsCiAgfSwKXTsKCmV4cG9ydCBmdW5jdGlvbiBnZXRQbGFuUHJpY2VJZChwbGFuOiBDcmVkaXRQbGFuKTogc3RyaW5nIHsKICByZXR1cm4gcHJvY2Vzcy5lbnZbcGxhbi5wcmljZUlkRW52XSB8fCAiIjsKfQoKZXhwb3J0IGNvbnN0IFBBWU1FTlRfREVTVElOQVRJT05TID0gewogIHVzZHRfdHJjMjA6IHsKICAgIGxhYmVsOiAiVVNEVCAoVFJPTiAvIFRSQzIwKSIsCiAgICBuZXR3b3JrSGludDogIlNlbmQgZXhhY3QgVVNEVCBvbiBUUkMyMCBuZXR3b3JrIG9ubHkiLAogICAgYWRkcmVzczogcHJvY2Vzcy5lbnYuTkVYVF9QVUJMSUNfVVNEVF9UUkMyMF9BRERSRVNTIHx8ICIiLAogIH0sCiAgdXNkdF9iZXAyMDogewogICAgbGFiZWw6ICJVU0RUIChCTkIgU21hcnQgQ2hhaW4gLyBCRVAyMCkiLAogICAgbmV0d29ya0hpbnQ6ICJTZW5kIGV4YWN0IFVTRFQgb24gQkVQMjAgKEJTQykgbmV0d29yayBvbmx5IiwKICAgIGFkZHJlc3M6IHByb2Nlc3MuZW52Lk5FWFRfUFVCTElDX1VTRFRfQkVQMjBfQUREUkVTUyB8fCAiIiwKICB9LAogIHVwaV9tZXJjaGFudDogewogICAgbGFiZWw6ICJVUEkgLyBBaXJ0ZWwgTWVyY2hhbnQgKEluZGlhKSIsCiAgICBuZXR3b3JrSGludDogIlBheSB2aWEgYW55IFVQSSBhcHAgKEdQYXksIFBob25lUGUsIFBheXRtLCBBaXJ0ZWwpIiwKICAgIHVwaUlkOiBwcm9jZXNzLmVudi5ORVhUX1BVQkxJQ19NRVJDSEFOVF9VUElfSUQgfHwgIiIsCiAgICBwYXllZU5hbWU6IHByb2Nlc3MuZW52Lk5FWFRfUFVCTElDX01FUkNIQU5UX1VQSV9OQU1FIHx8ICJTaG9ydGxpc3RDViIsCiAgfSwKfTsK
+export interface CreditPlan {
+  id: string;
+  credits: number;
+  usdPrice: number;
+  inrPrice: number;
+  label: string;
+  priceIdEnv: string;
+}
+
+export const CREDIT_PACK_DEFAULT: CreditPlan = {
+  id: "pack_25",
+  credits: 25,
+  usdPrice: 9,
+  inrPrice: 750,
+  label: "25 CV Screening Credits",
+  priceIdEnv: "NEXT_PUBLIC_PADDLE_PRICE_ID_CREDITS",
+};
+
+// Free credits for every new user (set in Supabase schema default): 3.
+export const FREE_CREDITS = 3;
+
+export const CREDIT_PLANS: CreditPlan[] = [
+  {
+    id: "pack_10",
+    credits: 10,
+    usdPrice: 4,
+    inrPrice: 350,
+    label: "10 CV Screening Credits",
+    priceIdEnv: "NEXT_PUBLIC_PADDLE_PRICE_ID_10_CREDITS",
+  },
+  CREDIT_PACK_DEFAULT,
+  {
+    id: "pack_100",
+    credits: 100,
+    usdPrice: 29,
+    inrPrice: 2400,
+    label: "100 CV Screening Credits",
+    priceIdEnv: "NEXT_PUBLIC_PADDLE_PRICE_ID_100_CREDITS",
+  },
+];
+
+export function getPlanPriceId(plan: CreditPlan): string {
+  return process.env[plan.priceIdEnv] || "";
+}
+
+export const PAYMENT_DESTINATIONS = {
+  usdt_trc20: {
+    label: "USDT (TRON / TRC20)",
+    networkHint: "Send exact USDT on TRC20 network only",
+    address: process.env.NEXT_PUBLIC_USDT_TRC20_ADDRESS || "",
+  },
+  usdt_bep20: {
+    label: "USDT (BNB Smart Chain / BEP20)",
+    networkHint: "Send exact USDT on BEP20 (BSC) network only",
+    address: process.env.NEXT_PUBLIC_USDT_BEP20_ADDRESS || "",
+  },
+  upi_merchant: {
+    label: "UPI / Airtel Merchant (India)",
+    networkHint: "Pay via any UPI app (GPay, PhonePe, Paytm, Airtel)",
+    upiId: process.env.NEXT_PUBLIC_MERCHANT_UPI_ID || "",
+    payeeName: process.env.NEXT_PUBLIC_MERCHANT_UPI_NAME || "ShortlistCV",
+  },
+};
