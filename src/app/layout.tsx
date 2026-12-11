@@ -31,6 +31,9 @@ export const metadata: Metadata = {
     canonical: "https://www.shortlst.cv/",
   },
   manifest: "/manifest.webmanifest",
+  verification: {
+    google: "ZcmLX-ipjA5iDKqOvEVZ2OeRmxKrDaFSPEzTZQSGEVA",
+  },
   icons: {
     icon: "/logo.svg",
     apple: "/logo.svg",
