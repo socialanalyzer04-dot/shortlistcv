@@ -1,1 +1,24 @@
-aW1wb3J0IHsgRW52aXJvbm1lbnQsIFBhZGRsZSB9IGZyb20gIkBwYWRkbGUvcGFkZGxlLW5vZGUtc2RrIjsKaW1wb3J0IHsgQ1JFRElUX1BMQU5TLCBnZXRQbGFuUHJpY2VJZCB9IGZyb20gIi4vcGF5bWVudENvbmZpZyI7CgpleHBvcnQgZnVuY3Rpb24gZ2V0UGFkZGxlQ2xpZW50KCkgewogIGNvbnN0IGFwaUtleSA9IHByb2Nlc3MuZW52LlBBRERMRV9BUElfS0VZOwogIGlmICghYXBpS2V5KSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoIk1pc3NpbmcgUEFERExFX0FQSV9LRVkgZW52aXJvbm1lbnQgdmFyaWFibGUuIik7CiAgfQoKICBjb25zdCBlbnZpcm9ubWVudCA9CiAgICBwcm9jZXNzLmVudi5QQURETEVfRU5WID09PSAicHJvZHVjdGlvbiIKICAgICAgPyBFbnZpcm9ubWVudC5wcm9kdWN0aW9uCiAgICAgIDogRW52aXJvbm1lbnQuc2FuZGJveDsKCiAgcmV0dXJuIG5ldyBQYWRkbGUoYXBpS2V5LCB7IGVudmlyb25tZW50IH0pOwp9CgpleHBvcnQgY29uc3QgQ1JFRElUX1BBQ0tTOiBSZWNvcmQ8c3RyaW5nLCB7IGNyZWRpdHM6IG51bWJlcjsgbGFiZWw6IHN0cmluZyB9PiA9CiAgT2JqZWN0LmZyb21FbnRyaWVzKAogICAgQ1JFRElUX1BMQU5TLmZpbHRlcigocGxhbikgPT4gZ2V0UGxhblByaWNlSWQocGxhbikpLm1hcCgocGxhbikgPT4gWwogICAgICBnZXRQbGFuUHJpY2VJZChwbGFuKSwKICAgICAgeyBjcmVkaXRzOiBwbGFuLmNyZWRpdHMsIGxhYmVsOiBwbGFuLmxhYmVsIH0sCiAgICBdKQogICk7Cg==
+import { Environment, Paddle } from "@paddle/paddle-node-sdk";
+import { CREDIT_PLANS, getPlanPriceId } from "./paymentConfig";
+
+export function getPaddleClient() {
+  const apiKey = process.env.PADDLE_API_KEY;
+  if (!apiKey) {
+    throw new Error("Missing PADDLE_API_KEY environment variable.");
+  }
+
+  const environment =
+    process.env.PADDLE_ENV === "production"
+      ? Environment.production
+      : Environment.sandbox;
+
+  return new Paddle(apiKey, { environment });
+}
+
+export const CREDIT_PACKS: Record<string, { credits: number; label: string }> =
+  Object.fromEntries(
+    CREDIT_PLANS.filter((plan) => getPlanPriceId(plan)).map((plan) => [
+      getPlanPriceId(plan),
+      { credits: plan.credits, label: plan.label },
+    ])
+  );
