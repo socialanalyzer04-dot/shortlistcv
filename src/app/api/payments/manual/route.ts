@@ -1,1 +1,102 @@
-aW1wb3J0IHsgTmV4dFJlcXVlc3QsIE5leHRSZXNwb25zZSB9IGZyb20gIm5leHQvc2VydmVyIjsKaW1wb3J0IHsgQ1JFRElUX1BBQ0tfREVGQVVMVCwgQ1JFRElUX1BMQU5TIH0gZnJvbSAiQC9saWIvcGF5bWVudENvbmZpZyI7CmltcG9ydCB7IGdldFN1cGFiYXNlQWRtaW4gfSBmcm9tICJAL2xpYi9zdXBhYmFzZSI7CmltcG9ydCB7IGNyZWF0ZVN1cGFiYXNlU2VydmVyQ2xpZW50IH0gZnJvbSAiQC9saWIvc3VwYWJhc2Uvc2VydmVyIjsKCmV4cG9ydCBjb25zdCBydW50aW1lID0gIm5vZGVqcyI7Cgpjb25zdCBWQUxJRF9NRVRIT0RTID0gbmV3IFNldChbInVzZHRfdHJjMjAiLCAidXNkdF9iZXAyMCIsICJ1cGlfbWVyY2hhbnQiXSk7CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gR0VUKCkgewogIGNvbnN0IHN1cGFiYXNlQXV0aCA9IGF3YWl0IGNyZWF0ZVN1cGFiYXNlU2VydmVyQ2xpZW50KCk7CiAgY29uc3QgewogICAgZGF0YTogeyB1c2VyIH0sCiAgfSA9IGF3YWl0IHN1cGFiYXNlQXV0aC5hdXRoLmdldFVzZXIoKTsKCiAgaWYgKCF1c2VyPy5lbWFpbCkgewogICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKHsgZXJyb3I6ICJVbmF1dGhvcml6ZWQuIiB9LCB7IHN0YXR1czogNDAxIH0pOwogIH0KCiAgY29uc3Qgc3VwYWJhc2UgPSBnZXRTdXBhYmFzZUFkbWluKCk7CiAgY29uc3QgeyBkYXRhIH0gPSBhd2FpdCBzdXBhYmFzZQogICAgLmZyb20oIm1hbnVhbF9wYXltZW50X3JlcXVlc3RzIikKICAgIC5zZWxlY3QoIioiKQogICAgLmVxKCJ1c2VyX2VtYWlsIiwgdXNlci5lbWFpbC50cmltKCkudG9Mb3dlckNhc2UoKSkKICAgIC5vcmRlcigiY3JlYXRlZF9hdCIsIHsgYXNjZW5kaW5nOiBmYWxzZSB9KQogICAgLmxpbWl0KDEwKTsKCiAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKHsgcmVxdWVzdHM6IGRhdGEgfHwgW10gfSk7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBQT1NUKHJlcTogTmV4dFJlcXVlc3QpIHsKICB0cnkgewogICAgY29uc3Qgc3VwYWJhc2VBdXRoID0gYXdhaXQgY3JlYXRlU3VwYWJhc2VTZXJ2ZXJDbGllbnQoKTsKICAgIGNvbnN0IHsKICAgICAgZGF0YTogeyB1c2VyIH0sCiAgICB9ID0gYXdhaXQgc3VwYWJhc2VBdXRoLmF1dGguZ2V0VXNlcigpOwoKICAgIGlmICghdXNlcj8uZW1haWwpIHsKICAgICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKHsgZXJyb3I6ICJVbmF1dGhvcml6ZWQuIiB9LCB7IHN0YXR1czogNDAxIH0pOwogICAgfQoKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZXEuanNvbigpOwogICAgY29uc3QgbWV0aG9kID0gdHlwZW9mIGJvZHk/Lm1ldGhvZCA9PT0gInN0cmluZyIgPyBib2R5Lm1ldGhvZCA6ICIiOwogICAgY29uc3QgdHhSZWZlcmVuY2UgPQogICAgICB0eXBlb2YgYm9keT8udHhSZWZlcmVuY2UgPT09ICJzdHJpbmciID8gYm9keS50eFJlZmVyZW5jZS50cmltKCkgOiAiIjsKCiAgICBpZiAoIVZBTElEX01FVEhPRFMuaGFzKG1ldGhvZCkpIHsKICAgICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKAogICAgICAgIHsgZXJyb3I6ICJJbnZhbGlkIHBheW1lbnQgbWV0aG9kIHNlbGVjdGVkLiIgfSwKICAgICAgICB7IHN0YXR1czogNDAwIH0KICAgICAgKTsKICAgIH0KCiAgICBpZiAodHhSZWZlcmVuY2UubGVuZ3RoIDwgOCB8fCB0eFJlZmVyZW5jZS5sZW5ndGggPiAxMjApIHsKICAgICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKAogICAgICAgIHsgZXJyb3I6ICJQbGVhc2UgZW50ZXIgYSB2YWxpZCBUcmFuc2FjdGlvbiBIYXNoIChUWElEKSBvciAxMi1kaWdpdCBVUEkgVVRSLiIgfSwKICAgICAgICB7IHN0YXR1czogNDAwIH0KICAgICAgKTsKICAgIH0KCiAgICBjb25zdCBwbGFuID0KICAgICAgQ1JFRElUX1BMQU5TLmZpbmQoKHApID0+IHAuaWQgPT09IGJvZHk/LnBsYW5JZCkgfHwgQ1JFRElUX1BBQ0tfREVGQVVMVDsKCiAgICBjb25zdCBhbW91bnRMYWJlbCA9CiAgICAgIG1ldGhvZCA9PT0gInVwaV9tZXJjaGFudCIKICAgICAgICA/IGDigrkke3BsYW4uaW5yUHJpY2V9IElOUmAKICAgICAgICA6IGAke3BsYW4udXNkUHJpY2V9IFVTRFRgOwoKICAgIGNvbnN0IHN1cGFiYXNlID0gZ2V0U3VwYWJhc2VBZG1pbigpOwogICAgY29uc3QgeyBkYXRhLCBlcnJvciB9ID0gYXdhaXQgc3VwYWJhc2UKICAgICAgLmZyb20oIm1hbnVhbF9wYXltZW50X3JlcXVlc3RzIikKICAgICAgLmluc2VydCh7CiAgICAgICAgdXNlcl9lbWFpbDogdXNlci5lbWFpbC50cmltKCkudG9Mb3dlckNhc2UoKSwKICAgICAgICBtZXRob2QsCiAgICAgICAgYW1vdW50X2xhYmVsOiBhbW91bnRMYWJlbCwKICAgICAgICBjcmVkaXRzX3JlcXVlc3RlZDogcGxhbi5jcmVkaXRzLAogICAgICAgIHR4X3JlZmVyZW5jZTogdHhSZWZlcmVuY2UsCiAgICAgIH0pCiAgICAgIC5zZWxlY3QoIioiKQogICAgICAuc2luZ2xlKCk7CgogICAgaWYgKGVycm9yKSB7CiAgICAgIGlmIChlcnJvci5jb2RlID09PSAiMjM1MDUiKSB7CiAgICAgICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKAogICAgICAgICAgeyBlcnJvcjogIlRoaXMgVFhJRCAvIFVUUiBoYXMgYWxyZWFkeSBiZWVuIHN1Ym1pdHRlZC4iIH0sCiAgICAgICAgICB7IHN0YXR1czogNDA5IH0KICAgICAgICApOwogICAgICB9CiAgICAgIHJldHVybiBOZXh0UmVzcG9uc2UuanNvbigKICAgICAgICB7IGVycm9yOiAiRmFpbGVkIHRvIHJlY29yZCBwYXltZW50IHJlZmVyZW5jZS4iIH0sCiAgICAgICAgeyBzdGF0dXM6IDUwMCB9CiAgICAgICk7CiAgICB9CgogICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKHsgcmVxdWVzdDogZGF0YSB9KTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBOZXh0UmVzcG9uc2UuanNvbigKICAgICAgeyBlcnJvcjogIkludmFsaWQgcmVxdWVzdCBwYXlsb2FkLiIgfSwKICAgICAgeyBzdGF0dXM6IDQwMCB9CiAgICApOwogIH0KfQo=
+import { NextRequest, NextResponse } from "next/server";
+import { CREDIT_PACK_DEFAULT, CREDIT_PLANS } from "@/lib/paymentConfig";
+import { getSupabaseAdmin } from "@/lib/supabase";
+import { createSupabaseServerClient } from "@/lib/supabase/server";
+
+export const runtime = "nodejs";
+
+const VALID_METHODS = new Set(["usdt_trc20", "usdt_bep20", "upi_merchant"]);
+
+export async function GET() {
+  const supabaseAuth = await createSupabaseServerClient();
+  const {
+    data: { user },
+  } = await supabaseAuth.auth.getUser();
+
+  if (!user?.email) {
+    return NextResponse.json({ error: "Unauthorized." }, { status: 401 });
+  }
+
+  const supabase = getSupabaseAdmin();
+  const { data } = await supabase
+    .from("manual_payment_requests")
+    .select("*")
+    .eq("user_email", user.email.trim().toLowerCase())
+    .order("created_at", { ascending: false })
+    .limit(10);
+
+  return NextResponse.json({ requests: data || [] });
+}
+
+export async function POST(req: NextRequest) {
+  try {
+    const supabaseAuth = await createSupabaseServerClient();
+    const {
+      data: { user },
+    } = await supabaseAuth.auth.getUser();
+
+    if (!user?.email) {
+      return NextResponse.json({ error: "Unauthorized." }, { status: 401 });
+    }
+
+    const body = await req.json();
+    const method = typeof body?.method === "string" ? body.method : "";
+    const txReference =
+      typeof body?.txReference === "string" ? body.txReference.trim() : "";
+
+    if (!VALID_METHODS.has(method)) {
+      return NextResponse.json(
+        { error: "Invalid payment method selected." },
+        { status: 400 }
+      );
+    }
+
+    if (txReference.length < 8 || txReference.length > 120) {
+      return NextResponse.json(
+        { error: "Please enter a valid Transaction Hash (TXID) or 12-digit UPI UTR." },
+        { status: 400 }
+      );
+    }
+
+    const plan =
+      CREDIT_PLANS.find((p) => p.id === body?.planId) || CREDIT_PACK_DEFAULT;
+
+    const amountLabel =
+      method === "upi_merchant"
+        ? `₹${plan.inrPrice} INR`
+        : `${plan.usdPrice} USDT`;
+
+    const supabase = getSupabaseAdmin();
+    const { data, error } = await supabase
+      .from("manual_payment_requests")
+      .insert({
+        user_email: user.email.trim().toLowerCase(),
+        method,
+        amount_label: amountLabel,
+        credits_requested: plan.credits,
+        tx_reference: txReference,
+      })
+      .select("*")
+      .single();
+
+    if (error) {
+      if (error.code === "23505") {
+        return NextResponse.json(
+          { error: "This TXID / UTR has already been submitted." },
+          { status: 409 }
+        );
+      }
+      return NextResponse.json(
+        { error: "Failed to record payment reference." },
+        { status: 500 }
+      );
+    }
+
+    return NextResponse.json({ request: data });
+  } catch {
+    return NextResponse.json(
+      { error: "Invalid request payload." },
+      { status: 400 }
+    );
+  }
+}
