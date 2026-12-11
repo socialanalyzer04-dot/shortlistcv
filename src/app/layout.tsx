@@ -1,0 +1,111 @@
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import { FloatingSupportDrawer } from "@/components/FloatingSupportDrawer";
+import { SupportFooter } from "@/components/SupportFooter";
+import "./globals.css";
+
+const inter = Inter({ subsets: ["latin"] });
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://shortlst.cv"),
+  title: {
+    default: "ShortlistCV (shortlst.cv) — AI Resume Screening & Candidate Ranking",
+    template: "%s | ShortlistCV",
+  },
+  description:
+    "Screen and rank multiple PDF resumes against any job description in seconds. Built for global and Indian hiring teams with instant shortlists, notes, and PDF/CSV exports.",
+  keywords: [
+    "shortlst.cv",
+    "shortlistcv",
+    "AI resume screening",
+    "resume ranker",
+    "batch PDF resume screening",
+    "AI hiring tool India",
+    "global resume screening SaaS",
+    "candidate shortlisting software",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    alternateLocale: ["en_IN"],
+    url: "https://shortlst.cv",
+    siteName: "ShortlistCV",
+    title: "ShortlistCV — AI Resume Screening & Candidate Ranking",
+    description:
+      "Batch-screen PDF resumes against job descriptions, rank candidates 0–100, add recruiter notes, and export shortlist PDFs or CSVs.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ShortlistCV — AI Resume Screening & Candidate Ranking",
+    description:
+      "Rank candidate resumes fast with structured AI scoring, disposition filters, and instant PDF/CSV exports.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://shortlst.cv/#organization",
+      name: "ShortlistCV",
+      url: "https://shortlst.cv",
+      foundingDate: "2021",
+      description:
+        "Global AI resume screening and candidate ranking platform serving hiring teams worldwide and in India.",
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://shortlst.cv/#software",
+      name: "ShortlistCV",
+      url: "https://shortlst.cv",
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Web",
+      offers: {
+        "@type": "Offer",
+        price: "9",
+        priceCurrency: "USD",
+        description: "25 CV Screening Credits pack (plus starter free credits)",
+      },
+      provider: {
+        "@id": "https://shortlst.cv/#organization",
+      },
+    },
+  ],
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en" className="h-full">
+      <body
+        className={`${inter.className} min-h-full flex flex-col bg-slate-50 text-slate-900 antialiased`}
+      >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <main className="flex-1 flex flex-col">{children}</main>
+        <SupportFooter />
+        <FloatingSupportDrawer />
+      </body>
+    </html>
+  );
+}
