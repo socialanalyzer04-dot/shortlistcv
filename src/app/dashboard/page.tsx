@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { BuyCreditsModal } from "@/components/BuyCreditsModal";
+import { BrandLogo } from "@/components/BrandLogo";
 import { ExportCsvButton } from "@/components/ExportCsvButton";
 import { OPEN_SUPPORT_EVENT } from "@/components/FloatingSupportDrawer";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
@@ -473,13 +474,7 @@ export default function DashboardPage() {
     <div className="flex-1 bg-slate-50 text-slate-900">
       <header className="sticky top-0 z-10 bg-white border-b border-slate-200">
         <div className="max-w-4xl mx-auto px-4 min-h-14 py-2 flex flex-wrap items-center justify-between gap-2">
-          <Link
-            href="/"
-            className="flex items-center gap-2 font-bold text-base tracking-tight"
-          >
-            <span className="inline-block w-2.5 h-2.5 rounded-full bg-accent" />
-            <span>shortlistcv</span>
-          </Link>
+          <BrandLogo />
 
           <div className="flex items-center gap-2 sm:gap-3">
             {userEmail && (
