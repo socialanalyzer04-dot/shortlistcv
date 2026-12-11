@@ -1,1 +1,63 @@
-aW1wb3J0IHsgTmV4dFJlcXVlc3QsIE5leHRSZXNwb25zZSB9IGZyb20gIm5leHQvc2VydmVyIjsKaW1wb3J0IHsgQ1JFRElUX1BMQU5TLCBnZXRQbGFuUHJpY2VJZCB9IGZyb20gIkAvbGliL3BheW1lbnRDb25maWciOwppbXBvcnQgeyBnZXRQYWRkbGVDbGllbnQgfSBmcm9tICJAL2xpYi9wYWRkbGUiOwppbXBvcnQgeyBjcmVhdGVTdXBhYmFzZVNlcnZlckNsaWVudCB9IGZyb20gIkAvbGliL3N1cGFiYXNlL3NlcnZlciI7CgpleHBvcnQgY29uc3QgcnVudGltZSA9ICJub2RlanMiOwoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIFBPU1QocmVxOiBOZXh0UmVxdWVzdCkgewogIHRyeSB7CiAgICBjb25zdCBzdXBhYmFzZSA9IGF3YWl0IGNyZWF0ZVN1cGFiYXNlU2VydmVyQ2xpZW50KCk7CiAgICBjb25zdCB7CiAgICAgIGRhdGE6IHsgdXNlciB9LAogICAgfSA9IGF3YWl0IHN1cGFiYXNlLmF1dGguZ2V0VXNlcigpOwoKICAgIGlmICghdXNlcj8uZW1haWwpIHsKICAgICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKHsgZXJyb3I6ICJVbmF1dGhvcml6ZWQuIiB9LCB7IHN0YXR1czogNDAxIH0pOwogICAgfQoKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZXEuanNvbigpLmNhdGNoKCgpID0+ICh7fSkpOwogICAgY29uc3QgcHJpY2VJZCA9CiAgICAgIHR5cGVvZiBib2R5Py5wcmljZUlkID09PSAic3RyaW5nIiAmJiBib2R5LnByaWNlSWQudHJpbSgpCiAgICAgICAgPyBib2R5LnByaWNlSWQudHJpbSgpCiAgICAgICAgOiBwcm9jZXNzLmVudi5ORVhUX1BVQkxJQ19QQURETEVfUFJJQ0VfSURfQ1JFRElUUzsKCiAgICBpZiAoIXByaWNlSWQpIHsKICAgICAgcmV0dXJuIE5leHRSZXNwb25zZS5qc29uKAogICAgICAgIHsgZXJyb3I6ICJNaXNzaW5nIFBhZGRsZSBQcmljZSBJRCBjb25maWd1cmF0aW9uLiIgfSwKICAgICAgICB7IHN0YXR1czogNTAwIH0KICAgICAgKTsKICAgIH0KCiAgICBjb25zdCBwYWNrID0gQ1JFRElUX1BMQU5TLmZpbmQoCiAgICAgIChwbGFuKSA9PiBnZXRQbGFuUHJpY2VJZChwbGFuKSA9PT0gcHJpY2VJZAogICAgKTsKICAgIGlmICghcGFjaykgewogICAgICByZXR1cm4gTmV4dFJlc3BvbnNlLmpzb24oCiAgICAgICAgeyBlcnJvcjogIlVua25vd24gY3JlZGl0IHBsYW4gc2VsZWN0ZWQuIiB9LAogICAgICAgIHsgc3RhdHVzOiA0MDAgfQogICAgICApOwogICAgfQogICAgY29uc3QgcGFkZGxlID0gZ2V0UGFkZGxlQ2xpZW50KCk7CgogICAgY29uc3QgdHJhbnNhY3Rpb24gPSBhd2FpdCBwYWRkbGUudHJhbnNhY3Rpb25zLmNyZWF0ZSh7CiAgICAgIGl0ZW1zOiBbeyBwcmljZUlkLCBxdWFudGl0eTogMSB9XSwKICAgICAgY3VzdG9tRGF0YTogewogICAgICAgIGVtYWlsOiB1c2VyLmVtYWlsLnRvTG93ZXJDYXNlKCksCiAgICAgICAgY3JlZGl0czogU3RyaW5nKHBhY2suY3JlZGl0cyksCiAgICAgIH0sCiAgICB9KTsKCiAgICByZXR1cm4gTmV4dFJlc3BvbnNlLmpzb24oewogICAgICB0cmFuc2FjdGlvbklkOiB0cmFuc2FjdGlvbi5pZCwKICAgICAgY2hlY2tvdXRVcmw6IHRyYW5zYWN0aW9uLmNoZWNrb3V0Py51cmwgfHwgbnVsbCwKICAgICAgY3JlZGl0czogcGFjay5jcmVkaXRzLAogICAgfSk7CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjb25zb2xlLmVycm9yKCJQT1NUIC9hcGkvY2hlY2tvdXQgZXJyb3I6IiwgZXJyKTsKICAgIHJldHVybiBOZXh0UmVzcG9uc2UuanNvbigKICAgICAgeyBlcnJvcjogIkZhaWxlZCB0byBpbml0aWFsaXplIFBhZGRsZSBjaGVja291dC4iIH0sCiAgICAgIHsgc3RhdHVzOiA1MDAgfQogICAgKTsKICB9Cn0K
+import { NextRequest, NextResponse } from "next/server";
+import { CREDIT_PLANS, getPlanPriceId } from "@/lib/paymentConfig";
+import { getPaddleClient } from "@/lib/paddle";
+import { createSupabaseServerClient } from "@/lib/supabase/server";
+
+export const runtime = "nodejs";
+
+export async function POST(req: NextRequest) {
+  try {
+    const supabase = await createSupabaseServerClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (!user?.email) {
+      return NextResponse.json({ error: "Unauthorized." }, { status: 401 });
+    }
+
+    const body = await req.json().catch(() => ({}));
+    const priceId =
+      typeof body?.priceId === "string" && body.priceId.trim()
+        ? body.priceId.trim()
+        : process.env.NEXT_PUBLIC_PADDLE_PRICE_ID_CREDITS;
+
+    if (!priceId) {
+      return NextResponse.json(
+        { error: "Missing Paddle Price ID configuration." },
+        { status: 500 }
+      );
+    }
+
+    const pack = CREDIT_PLANS.find(
+      (plan) => getPlanPriceId(plan) === priceId
+    );
+    if (!pack) {
+      return NextResponse.json(
+        { error: "Unknown credit plan selected." },
+        { status: 400 }
+      );
+    }
+    const paddle = getPaddleClient();
+
+    const transaction = await paddle.transactions.create({
+      items: [{ priceId, quantity: 1 }],
+      customData: {
+        email: user.email.toLowerCase(),
+        credits: String(pack.credits),
+      },
+    });
+
+    return NextResponse.json({
+      transactionId: transaction.id,
+      checkoutUrl: transaction.checkout?.url || null,
+      credits: pack.credits,
+    });
+  } catch (err) {
+    console.error("POST /api/checkout error:", err);
+    return NextResponse.json(
+      { error: "Failed to initialize Paddle checkout." },
+      { status: 500 }
+    );
+  }
+}
