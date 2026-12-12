@@ -51,6 +51,21 @@ export function SupportFooter() {
             <span>· Est. {BRAND_EST_YEAR}</span>
           </div>
 
+          <nav className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <Link href="/pricing" className="font-semibold text-slate-700 hover:text-accent">
+              Pricing
+            </Link>
+            <Link href="/terms" className="hover:text-accent">
+              Terms
+            </Link>
+            <Link href="/privacy" className="hover:text-accent">
+              Privacy
+            </Link>
+            <Link href="/refund" className="hover:text-accent">
+              Refund Policy
+            </Link>
+          </nav>
+
           <p>© {BRAND_EST_YEAR}–2024 ShortlistCV Inc. All rights reserved.</p>
         </div>
       </div>

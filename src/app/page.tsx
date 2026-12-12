@@ -59,6 +59,12 @@ export default function HomePage() {
               FAQ
             </a>
             <Link
+              href="/pricing"
+              className="hidden sm:inline text-xs font-medium text-slate-600 hover:text-accent"
+            >
+              Pricing
+            </Link>
+            <Link
               href="/login"
               className="rounded-lg bg-accent px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-blue-600 transition-colors"
             >
