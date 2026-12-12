@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { CREDIT_PACK_DEFAULT, CREDIT_PLANS } from "@/lib/paymentConfig";
 import { getSupabaseAdmin } from "@/lib/supabase";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { normalizeEmail } from "@/lib/antiAbuse";
 
 export const runtime = "nodejs";
 
@@ -21,7 +22,7 @@ export async function GET() {
   const { data } = await supabase
     .from("manual_payment_requests")
     .select("*")
-    .eq("user_email", user.email.trim().toLowerCase())
+    .eq("user_email", normalizeEmail(user.email))
     .order("created_at", { ascending: false })
     .limit(10);
 
@@ -70,7 +71,7 @@ export async function POST(req: NextRequest) {
     const { data, error } = await supabase
       .from("manual_payment_requests")
       .insert({
-        user_email: user.email.trim().toLowerCase(),
+        user_email: normalizeEmail(user.email),
         method,
         amount_label: amountLabel,
         credits_requested: plan.credits,

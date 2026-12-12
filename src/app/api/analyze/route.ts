@@ -7,6 +7,12 @@ import {
   type ScreeningRow,
 } from "@/lib/supabase";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import {
+  ensureWallet,
+  getClientIpHash,
+  normalizeEmail,
+  sanitizeFingerprint,
+} from "@/lib/antiAbuse";
 import type { BatchFailure, CandidateAnalysis, ScreeningRecord } from "@/types";
 
 export const runtime = "nodejs";
@@ -89,7 +95,7 @@ export async function GET() {
       return NextResponse.json({ error: "Unauthorized." }, { status: 401 });
     }
 
-    const normalizedEmail = user.email.trim().toLowerCase();
+    const normalizedEmail = normalizeEmail(user.email);
     const supabase = getSupabaseAdmin();
 
     const { data, error } = await supabase
@@ -216,7 +222,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Unauthorized." }, { status: 401 });
     }
 
-    const normalizedEmail = user.email.trim().toLowerCase();
+    const normalizedEmail = normalizeEmail(user.email);
     const formData = await req.formData();
     const jobDescription = formData.get("jobDescription");
 
@@ -257,21 +263,12 @@ export async function POST(req: NextRequest) {
     const supabase = getSupabaseAdmin();
     const openai = getOpenAIClient();
 
-    await supabase
-      .from("credit_wallets")
-      .upsert(
-        { email: normalizedEmail, credits: 3 },
-        { onConflict: "email", ignoreDuplicates: true }
-      );
-
-    const { data: walletRow } = await supabase
-      .from("credit_wallets")
-      .select("credits")
-      .eq("email", normalizedEmail)
-      .single();
-
-    let latestCredits =
-      typeof walletRow?.credits === "number" ? walletRow.credits : 3;
+    let latestCredits = await ensureWallet(
+      supabase,
+      normalizedEmail,
+      sanitizeFingerprint(formData.get("deviceFingerprint")),
+      getClientIpHash(req.headers)
+    );
 
     if (latestCredits <= 0) {
       return NextResponse.json(

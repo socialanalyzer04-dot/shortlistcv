@@ -43,8 +43,10 @@ export default function PrivacyPage() {
               We collect your email address (used for magic-link sign-in), the
               resumes and job descriptions you upload, the screening results
               and notes generated from them, and payment references for credit
-              purchases. Card payments are processed by Paddle; we do not
-              receive or store your card details.
+              purchases. To prevent free-credit abuse we also store a hashed
+              device identifier and a hashed IP address when free credits are
+              claimed — never the raw values. Card payments are processed by
+              Paddle; we do not receive or store your card details.
             </p>
           </div>
 

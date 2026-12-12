@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { CREDIT_PLANS, getPlanPriceId } from "@/lib/paymentConfig";
 import { getPaddleClient } from "@/lib/paddle";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { normalizeEmail } from "@/lib/antiAbuse";
 
 export const runtime = "nodejs";
 
@@ -43,7 +44,7 @@ export async function POST(req: NextRequest) {
     const transaction = await paddle.transactions.create({
       items: [{ priceId, quantity: 1 }],
       customData: {
-        email: user.email.toLowerCase(),
+        email: normalizeEmail(user.email),
         credits: String(pack.credits),
       },
     });

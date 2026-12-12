@@ -9,6 +9,7 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { ExportCsvButton } from "@/components/ExportCsvButton";
 import { OPEN_SUPPORT_EVENT } from "@/components/FloatingSupportDrawer";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
+import { getDeviceFingerprint } from "@/lib/deviceFingerprint";
 import type { BatchFailure, DispositionType, ScreeningRecord } from "@/types";
 
 const ExportSummaryPdfButton = dynamic(
@@ -169,7 +170,8 @@ export default function DashboardPage() {
       if (active) setUserEmail(data.user?.email ?? null);
     });
 
-    fetch("/api/credits")
+    getDeviceFingerprint()
+      .then((fp) => fetch(fp ? `/api/credits?fp=${fp}` : "/api/credits"))
       .then((res) => res.json())
       .then((data) => {
         if (active && typeof data?.credits === "number") {
@@ -339,6 +341,10 @@ export default function DashboardPage() {
     try {
       const formData = new FormData();
       formData.append("jobDescription", jobDescription.trim());
+      const deviceFingerprint = await getDeviceFingerprint();
+      if (deviceFingerprint) {
+        formData.append("deviceFingerprint", deviceFingerprint);
+      }
       for (const file of selectedFiles) {
         formData.append("files", file);
       }

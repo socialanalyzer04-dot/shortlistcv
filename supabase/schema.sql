@@ -163,3 +163,19 @@ begin
   return v_new_balance;
 end;
 $$;
+
+-- Free-credit anti-abuse claims (12 Dec 2026): one device/IP should not
+-- collect free credits repeatedly with different email addresses.
+-- Only hashes are stored, never raw IP or device signals.
+create table if not exists public.free_credit_claims (
+  email text primary key,
+  fingerprint_hash text,
+  ip_hash text,
+  created_at timestamptz not null default now()
+);
+
+create index if not exists free_credit_claims_fingerprint_idx
+  on public.free_credit_claims (fingerprint_hash);
+
+create index if not exists free_credit_claims_ip_created_idx
+  on public.free_credit_claims (ip_hash, created_at desc);

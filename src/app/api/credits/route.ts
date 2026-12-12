@@ -1,10 +1,16 @@
-import { NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import {
+  ensureWallet,
+  getClientIpHash,
+  normalizeEmail,
+  sanitizeFingerprint,
+} from "@/lib/antiAbuse";
 
 export const runtime = "nodejs";
 
-export async function GET() {
+export async function GET(req: NextRequest) {
   const supabaseAuth = await createSupabaseServerClient();
   const {
     data: { user },
@@ -15,14 +21,15 @@ export async function GET() {
   }
 
   const supabase = getSupabaseAdmin();
-  const { data } = await supabase
-    .from("credit_wallets")
-    .select("credits")
-    .eq("email", user.email.trim().toLowerCase())
-    .maybeSingle();
+  const credits = await ensureWallet(
+    supabase,
+    normalizeEmail(user.email),
+    sanitizeFingerprint(req.nextUrl.searchParams.get("fp")),
+    getClientIpHash(req.headers)
+  );
 
   return NextResponse.json({
     email: user.email,
-    credits: data ? data.credits : 3,
+    credits,
   });
 }

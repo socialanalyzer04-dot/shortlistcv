@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { EventName } from "@paddle/paddle-node-sdk";
 import { getPaddleClient } from "@/lib/paddle";
 import { getSupabaseAdmin } from "@/lib/supabase";
+import { normalizeEmail } from "@/lib/antiAbuse";
 
 export const runtime = "nodejs";
 
@@ -35,7 +36,7 @@ export async function POST(req: NextRequest) {
       const tx = eventData.data;
       const customData = (tx.customData || {}) as Record<string, string>;
 
-      const email = customData.email?.trim().toLowerCase();
+      const email = customData.email ? normalizeEmail(customData.email) : undefined;
       const creditsToAdd = Number.parseInt(customData.credits || "25", 10);
 
       if (!email || !Number.isFinite(creditsToAdd) || creditsToAdd <= 0) {
