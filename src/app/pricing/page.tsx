@@ -6,13 +6,14 @@ import { CREDIT_PLANS, FREE_CREDITS } from "@/lib/paymentConfig";
 export const metadata: Metadata = {
   title: "Pricing — ShortlistCV (shortlst.cv)",
   description:
-    "ShortlistCV pricing: 3 free credits on signup, then 10 credits for $4, 25 credits for $9, or 100 credits for $29. 1 credit screens 1 resume. Pay by card, USDT or UPI.",
+    "ShortlistCV pricing: 3 free credits, then 10 credits $4, 25 credits $9, 100 credits $29. 1 credit = 1 resume. Card, USDT or UPI.",
   alternates: { canonical: "https://www.shortlst.cv/pricing" },
   openGraph: {
     title: "Pricing — ShortlistCV (shortlst.cv)",
     description:
       "3 free credits on signup. 10 credits $4, 25 credits $9, 100 credits $29. 1 credit = 1 resume screened.",
     url: "https://www.shortlst.cv/pricing",
+    images: [{ url: "/logo.svg", width: 512, height: 512, alt: "ShortlistCV logo" }],
   },
 };
 

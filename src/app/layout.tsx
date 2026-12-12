@@ -9,11 +9,11 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.shortlst.cv"),
   title: {
-    default: "ShortlistCV (shortlst.cv) — AI Resume Screening & Candidate Ranking",
+    default: "ShortlistCV — AI Resume Screening & Candidate Ranking",
     template: "%s | ShortlistCV",
   },
   description:
-    "Screen and rank multiple PDF resumes against any job description in seconds. Built for global and Indian hiring teams with instant shortlists, notes, and PDF/CSV exports.",
+    "Screen and rank PDF resumes against any job description in seconds. Built for global and Indian hiring teams, with PDF/CSV exports.",
   keywords: [
     "shortlst.cv",
     "shortlistcv",

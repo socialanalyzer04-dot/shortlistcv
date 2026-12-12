@@ -1,0 +1,16 @@
+# ShortlistCV
+
+> ShortlistCV (shortlst.cv) is an AI resume screening service: upload multiple PDF resumes plus a job description and get a 0-100 fit score, strengths, gaps, and a Shortlist / Interview / Reject recommendation for each candidate, with PDF and CSV export. New accounts get 3 free credits; 1 credit screens 1 resume.
+
+## Pages
+
+- [Home](https://www.shortlst.cv/): What ShortlistCV does and how batch screening works.
+- [Pricing](https://www.shortlst.cv/pricing): 3 free credits, then 10 credits $4, 25 credits $9, 100 credits $29. Pay by card, USDT or UPI.
+- [Terms of Service](https://www.shortlst.cv/terms)
+- [Privacy Policy](https://www.shortlst.cv/privacy)
+- [Refund Policy](https://www.shortlst.cv/refund): Full refund within 14 days on unused credits.
+
+## Contact
+
+- Email: support@shortlst.cv
+- Telegram: https://t.me/noxvaita
